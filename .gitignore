@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data (reproducible with src/collect_reviews.py)
+data/raw/
+data/processed/
