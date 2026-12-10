@@ -225,3 +225,5 @@ __marimo__/
 # Data (reproducible with src/collect_reviews.py)
 data/raw/
 data/processed/
+# Trained models (large files)
+models/

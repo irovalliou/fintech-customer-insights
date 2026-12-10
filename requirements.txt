@@ -2,3 +2,11 @@ google-play-scraper
 pandas
 python-dotenv
 langdetect
+torch
+transformers
+datasets
+accelerate
+scikit-learn
+google-genai
+pydantic
+openpyxl
