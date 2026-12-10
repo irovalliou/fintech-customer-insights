@@ -129,3 +129,4 @@ python src/compare_models.py       # 7. σύγκριση των δύο μοντ�
 ## Τεχνολογίες
 
 Python · pandas · Pydantic · Google Gemini API · PyTorch · Hugging Face Transformers · scikit-learn · matplotlib · Git
+**🚀 [Try the live demo](https://huggingface.co/spaces/Iro1/fintech-review-classifier)** · **🤗 [Model on Hugging Face](https://huggingface.co/Iro1/fintech-review-topic-distilbert)**
